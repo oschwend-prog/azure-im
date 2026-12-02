@@ -4,22 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>azure IM — Boutique Real Estate &amp; Infrastructure Investment, London</title>
-  <meta name="description" content="azure IM is a boutique London investment manager in European real estate and infrastructure — off-market origination, high-conviction assets and access to institutional capital across the UK and Europe." />
+  <meta name="description" content="azure IM is a boutique London investment manager in European real estate and infrastructure: off-market origination, capital raising and special situations across the UK and Europe." />
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="azure IM — Boutique Real Estate &amp; Infrastructure Investment, London" />
-  <meta property="og:description" content="Boutique London investment manager in European real estate and infrastructure — off-market origination, high-conviction assets and institutional capital." />
+  <meta property="og:description" content="Boutique London investment manager in European real estate and infrastructure: off-market origination, capital raising and special situations." />
   <meta property="og:url" content="https://www.azure-im.com/" />
   <meta property="og:image" content="https://www.azure-im.com/hero-poster.jpg" />
   <meta property="og:site_name" content="azure IM" />
-  <meta name="twitter:image" content="https://www.azure-im.com/hero-poster.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="azure IM — Boutique Real Estate &amp; Infrastructure Investment, London" />
+  <meta name="twitter:description" content="Boutique London investment manager in European real estate and infrastructure: off-market origination, capital raising and special situations." />
+  <meta name="twitter:image" content="https://www.azure-im.com/hero-poster.jpg" />
   <meta name="theme-color" content="#0c1830" />
   <link rel="canonical" href="https://www.azure-im.com/" />
 
-  <!-- Favicon (inline SVG) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1830'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%238fd0ee' text-anchor='middle'%3Ea%3C/text%3E%3C/svg%3E" />
+  <!-- Icons -->
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -37,10 +42,11 @@
     "name": "azure IM",
     "legalName": "azure IM Ltd.",
     "alternateName": "Azure Investment Management",
-    "description": "Boutique London-based investment manager specialising in European real estate and infrastructure — off-market origination, high-conviction assets and access to institutional capital.",
+    "description": "Boutique London-based investment manager specialising in European real estate and infrastructure: off-market origination, capital raising and special situations.",
     "url": "https://www.azure-im.com",
     "email": "info@azure-im.com",
     "image": "https://www.azure-im.com/hero-poster.jpg",
+    "logo": "https://www.azure-im.com/icon-512.png",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "19 Queen's Gate, SW7 5JE",
@@ -50,7 +56,7 @@
       "addressCountry": "GB"
     },
     "areaServed": ["United Kingdom", "Europe"],
-    "knowsAbout": ["Real estate investment", "Digital infrastructure", "Data centres", "Residential property", "Logistics real estate", "Luxury hospitality", "Capital raising"]
+    "knowsAbout": ["Real estate investment", "Digital infrastructure", "Data centres", "Residential property", "Logistics real estate", "Luxury hospitality", "Capital raising", "Special situations", "Distressed real estate", "Recapitalisations"]
   }
   </script>
 
@@ -59,33 +65,6 @@
 </head>
 <body id="top">
 
-  <!-- intro preloader (pure CSS auto-exit; never blocks if JS fails) -->
-  <div class="preloader" aria-hidden="true">
-    <span class="preloader-mark">azure <span>IM</span></span>
-    <span class="preloader-bar"></span>
-  </div>
-
-  <!-- duotone SVG filter (navy shadows → azure highlights) for treated photography -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <filter id="azure-duotone">
-      <feColorMatrix type="matrix" values="0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0 0 0 1 0"/>
-      <feComponentTransfer color-interpolation-filters="sRGB">
-        <feFuncR tableValues="0.047 0.560" type="table"/>
-        <feFuncG tableValues="0.094 0.815" type="table"/>
-        <feFuncB tableValues="0.196 0.933" type="table"/>
-      </feComponentTransfer>
-    </filter>
-    <filter id="azure-duotone-2">
-      <feColorMatrix type="matrix" values="0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0 0 0 1 0"/>
-      <feComponentTransfer color-interpolation-filters="sRGB">
-        <feFuncR tableValues="0.090 0.847" type="table"/>
-        <feFuncG tableValues="0.149 0.929" type="table"/>
-        <feFuncB tableValues="0.262 0.988" type="table"/>
-      </feComponentTransfer>
-    </filter>
-  </svg>
-
-  <div class="grain" aria-hidden="true"></div>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <!-- ───────────────── NAV ───────────────── -->
@@ -97,6 +76,7 @@
       <a href="#about">About</a>
       <a href="#approach">Approach</a>
       <a href="#sectors">Sectors</a>
+      <a href="#special-situations">Special situations</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </nav>
     <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false">
@@ -107,9 +87,10 @@
   <!-- ───────────────── HERO ───────────────── -->
   <section class="hero" data-hero>
     <div class="hero-media" aria-hidden="true">
-      <!-- self-hosted aerial drone footage: surf on the shore (web-optimized 1080p) -->
-      <video class="hero-video" autoplay muted loop playsinline preload="auto"
+      <!-- self-hosted aerial drone footage: 720p (2 MB) for phones and tablets, 1080p for desktop -->
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata"
              poster="hero-poster.jpg">
+        <source src="hero-720.mp4" type="video/mp4" media="(max-width: 1024px)" />
         <source src="hero-1080.mp4" type="video/mp4" />
       </video>
       <div class="hero-scrim"></div>
@@ -123,12 +104,12 @@
         <span class="line"><span class="line-in"><em>Management</em></span></span>
       </h1>
       <p class="hero-sub" data-reveal>
-        A European real estate and infrastructure specialist — investment
-        management and capital raising across high-conviction sectors.
+        A London-based specialist in European real estate and infrastructure:
+        investment management, capital raising and special situations.
       </p>
       <div class="hero-actions" data-reveal>
-        <a href="#contact" class="btn btn-primary" data-magnetic>Get in touch</a>
-        <a href="#approach" class="btn btn-ghost" data-magnetic>About the firm</a>
+        <a href="#contact" class="btn btn-primary">Get in touch</a>
+        <a href="#about" class="btn btn-ghost">About the firm</a>
       </div>
     </div>
 
@@ -143,29 +124,34 @@
     <div class="who-grid">
       <div class="who-lede-col">
         <p class="lede" data-reveal>
-          azure IM is pioneering a new era of real estate and infrastructure
-          investment, targeting opportunities driven by structural market trends
-          showing favourable supply–demand imbalances.
+          azure IM invests in European real estate and infrastructure where
+          structural demand, constrained supply and dislocated capital create
+          mispriced opportunity.
         </p>
         <figure class="who-photo" data-reveal>
-          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1400&q=80&auto=format&fit=crop"
-               alt="Aerial view of London along the River Thames" loading="lazy" data-duotone />
+          <img src="img/london-1600.webp"
+               srcset="img/london-900.webp 900w, img/london-1600.webp 1600w"
+               sizes="(max-width: 940px) 92vw, 560px"
+               width="1600" height="1100"
+               alt="London at dusk from above: the Thames, Tower Bridge and Canary Wharf" loading="lazy" />
           <figcaption>London · United Kingdom</figcaption>
         </figure>
       </div>
       <div class="who-body">
         <p data-reveal>
-          Our forward-looking approach uncovers untapped, often off-market
-          potential in high-growth sectors — backed by privileged access to
-          institutional capital and the relationships to act on it.
+          We originate directly, through long-standing relationships with
+          owners, operators, lenders and advisers. Much of what we pursue is
+          sourced bilaterally and never reaches an open process.
         </p>
         <p data-reveal>
-          Our approach is rooted in capitalizing on key trends—whether it's
-          urbanization, demographic shifts, or technological transformation—while
-          leveraging our deep understanding of Europe's dynamic and diverse real
-          estate landscape. By combining local market knowledge and data-driven
-          insights with strategic execution, we deliver resilient and superior
-          returns across economic cycles.
+          Every investment starts with a thematic view (demographics,
+          digitalisation, the repricing of European real estate) and is then
+          underwritten asset by asset: entry basis, cash flow, capital
+          structure and exit.
+        </p>
+        <p data-reveal>
+          We invest alongside institutional and private capital partners,
+          targeting attractive risk-adjusted returns through the cycle.
         </p>
       </div>
     </div>
@@ -177,7 +163,7 @@
     <div class="quote-scrim" aria-hidden="true"></div>
     <blockquote class="quote-inner">
       <p class="quote-text" data-reveal>
-        High-conviction themes, <em>executed with precision.</em>
+        Thematic conviction, <em>disciplined underwriting.</em>
       </p>
     </blockquote>
   </section>
@@ -187,36 +173,41 @@
     <div class="approach-grid">
       <figure class="approach-visual" data-reveal>
         <div class="approach-frame">
-          <img src="https://cdn.pixabay.com/photo/2020/02/27/08/05/city-4883769_1280.jpg"
-               alt="European cityscape at dusk" loading="lazy" data-parallax="0.12" data-duotone />
-          <div class="approach-glow" aria-hidden="true"></div>
+          <img src="img/europe-1280.webp"
+               srcset="img/europe-720.webp 720w, img/europe-1280.webp 1280w"
+               sizes="(max-width: 940px) 92vw, 600px"
+               width="1280" height="1600"
+               alt="The Metropolis building on Gran Vía, Madrid, at dusk" loading="lazy" data-parallax="0.12" />
         </div>
       </figure>
       <div class="approach-text">
         <h2 class="section-title" data-reveal>Real assets, sourced off-market.</h2>
         <p data-reveal>
-          azure IM is a dynamic London-based specialist in European real estate
-          and infrastructure. We originate off-market opportunities, invest and
-          manage high-conviction assets for our partners, and provide access to
-          deep institutional capital across the UK and Europe.
+          azure IM is a London-based boutique focused on European real assets.
+          We source bilaterally, underwrite conservatively and structure each
+          transaction to protect the downside before pursuing the upside.
         </p>
         <p data-reveal>
-          With a focus on opportunities driven by structural trends and imbalances
-          in supply and demand, we source, acquire and manage high-potential real
-          estate and infrastructure assets—reshaping investment strategies with
-          precision and excellence.
+          Our work runs across the capital structure, from common equity and
+          joint ventures to preferred equity and debt, and across the risk
+          spectrum, from core-plus income to value-add and opportunistic
+          situations.
         </p>
-        <div class="capabilities" data-reveal>
+        <dl class="capabilities" data-reveal>
           <div class="cap">
-            <h3>Investment management</h3>
-            <p>Originating off-market opportunities and managing high-conviction real assets through the cycle.</p>
+            <dt>Investment management</dt>
+            <dd>Origination, underwriting, structuring and asset management of real estate and infrastructure investments on behalf of our capital partners.</dd>
           </div>
           <div class="cap">
-            <h3>Capital raising</h3>
-            <p>Access to institutional and private capital for differentiated European strategies.</p>
+            <dt>Capital raising</dt>
+            <dd>Equity, joint venture and debt capital raised from institutional investors, family offices and lenders for sponsors and platforms across Europe.</dd>
           </div>
-        </div>
-        <a href="#contact" class="text-link" data-reveal data-magnetic>
+          <div class="cap">
+            <dt>Special situations</dt>
+            <dd>Distressed assets and broken capital structures, from recapitalisations to acquisitions out of lender-led and insolvency processes.</dd>
+          </div>
+        </dl>
+        <a href="#contact" class="text-link" data-reveal>
           Start a conversation
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
             <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -232,79 +223,107 @@
     <div class="sectors-grid">
       <article class="sector" data-reveal>
         <figure class="sector-media">
-          <img src="https://cdn.pixabay.com/photo/2024/10/01/15/54/ai-generated-9088888_1280.jpg"
-               alt="Data centre server hall" loading="lazy" data-duotone />
+          <img src="img/sector-digital-900.webp"
+               srcset="img/sector-digital-500.webp 500w, img/sector-digital-900.webp 900w"
+               sizes="(max-width: 540px) 92vw, (max-width: 940px) 46vw, 290px"
+               width="900" height="1125"
+               alt="Fibre cabling in a data centre rack" loading="lazy" />
           <figcaption><h3>Digital infrastructure</h3></figcaption>
         </figure>
-        <p>Data centres, powered land and the connectivity backbone of the digital economy.</p>
+        <p>Data centres, powered land and fibre: capacity-constrained assets serving cloud and AI demand.</p>
       </article>
       <article class="sector" data-reveal>
         <figure class="sector-media">
-          <img src="https://cdn.pixabay.com/photo/2022/04/10/19/33/house-7124141_1280.jpg"
-               alt="Modern residential building" loading="lazy" data-duotone />
+          <img src="img/sector-residential-900.webp"
+               srcset="img/sector-residential-500.webp 500w, img/sector-residential-900.webp 900w"
+               sizes="(max-width: 540px) 92vw, (max-width: 940px) 46vw, 290px"
+               width="900" height="1125"
+               alt="Modern apartment building against a clear sky" loading="lazy" />
           <figcaption><h3>Residential</h3></figcaption>
         </figure>
-        <p>Structural housing demand and supply–demand imbalances across European markets.</p>
+        <p>Rental housing, senior living and student accommodation in undersupplied European cities.</p>
       </article>
       <article class="sector" data-reveal>
         <figure class="sector-media">
-          <img src="https://cdn.pixabay.com/photo/2019/08/15/17/56/production-4408573_1280.jpg"
-               alt="Aerial logistics distribution centre" loading="lazy" data-duotone />
+          <img src="img/sector-logistics-900.webp"
+               srcset="img/sector-logistics-500.webp 500w, img/sector-logistics-900.webp 900w"
+               sizes="(max-width: 540px) 92vw, (max-width: 940px) 46vw, 290px"
+               width="900" height="1125"
+               alt="Aerial view of a logistics warehouse with a solar roof and trailers at the loading docks" loading="lazy" />
           <figcaption><h3>Logistics</h3></figcaption>
         </figure>
-        <p>Supply-chain, distribution and last-mile assets underpinning modern commerce.</p>
+        <p>Urban logistics, big-box distribution and light industrial, let to occupiers that need the location.</p>
       </article>
       <article class="sector" data-reveal>
         <figure class="sector-media">
-          <img src="https://cdn.pixabay.com/photo/2020/01/22/07/35/pool-4784641_1280.jpg"
-               alt="Luxury hotel infinity pool" loading="lazy" data-duotone />
+          <img src="img/sector-hospitality-900.webp"
+               srcset="img/sector-hospitality-500.webp 500w, img/sector-hospitality-900.webp 900w"
+               sizes="(max-width: 540px) 92vw, (max-width: 940px) 46vw, 290px"
+               width="900" height="1125"
+               alt="Grand white hotel on a cliff above the Mediterranean" loading="lazy" />
           <figcaption><h3>Luxury hospitality</h3></figcaption>
         </figure>
-        <p>Premium leisure and destination assets in high-barrier European locations.</p>
+        <p>Prime hotels and resorts in supply-constrained Southern European destinations.</p>
       </article>
     </div>
   </section>
 
-  <!-- ───────────────── DIGITAL INFRASTRUCTURE ───────────────── -->
-  <section class="infra" id="infrastructure">
-    <div class="infra-inner">
-      <div class="infra-text">
-        <h2 class="section-title" data-reveal>The backbone beneath the opportunity.</h2>
+  <!-- ───────────────── SPECIAL SITUATIONS (dark) ───────────────── -->
+  <section class="situations" id="special-situations">
+    <div class="situations-inner">
+      <div class="situations-text">
+        <h2 class="section-title" data-reveal>Sound assets, broken capital structures.</h2>
         <p data-reveal>
-          From powered land to data centres, we back the physical assets carrying
-          the digital economy — where connectivity, capital and structural demand
-          converge.
+          Higher rates and tighter credit have left good real estate carrying
+          the wrong balance sheet. We invest where the asset is sound and the
+          capital structure is not, bringing fresh capital and a credible route
+          to resolution for owners, lenders and insolvency practitioners.
         </p>
       </div>
-      <figure class="infra-globe" data-reveal>
-        <canvas data-globe aria-hidden="true"></canvas>
-      </figure>
+      <dl class="situations-list" data-reveal>
+        <div class="situation">
+          <dt>Distressed acquisitions</dt>
+          <dd>Assets acquired out of lender-led sales, receiverships and insolvency processes, at a basis that reflects the dislocation.</dd>
+        </div>
+        <div class="situation">
+          <dt>Recapitalisations</dt>
+          <dd>New equity and preferred capital to bridge refinancing gaps, relieve covenant pressure and complete stalled business plans.</dd>
+        </div>
+        <div class="situation">
+          <dt>Restructurings</dt>
+          <dd>Consensual solutions negotiated with sponsors and lenders where the existing structure no longer works.</dd>
+        </div>
+      </dl>
     </div>
   </section>
 
   <!-- ───────────────── CONTACT ───────────────── -->
   <section class="section contact" id="contact">
-    <h2 class="contact-title" data-reveal>Let's talk opportunity.</h2>
+    <h2 class="contact-title" data-reveal>Get in touch.</h2>
     <p class="contact-sub" data-reveal>
-      For partnership, capital raising and investment enquiries, reach out directly.
+      For investment, capital raising and special situations enquiries, contact us directly.
     </p>
     <a href="mailto:info@azure-im.com" class="contact-mail" data-reveal>info@azure-im.com</a>
 
     <form class="contact-form" data-reveal data-contact-form
-          action="https://formspree.io/f/your-form-id" method="POST">
+          action="/api/contact" method="POST">
       <div class="field">
-        <input type="text" id="name" name="name" placeholder=" " required />
+        <input type="text" id="name" name="name" placeholder=" " required maxlength="200" autocomplete="name" />
         <label for="name">Name</label>
       </div>
       <div class="field">
-        <input type="email" id="email" name="email" placeholder=" " required />
+        <input type="email" id="email" name="email" placeholder=" " required maxlength="254" autocomplete="email" />
         <label for="email">Email</label>
       </div>
       <div class="field field--full">
-        <textarea id="message" name="message" rows="3" placeholder=" " required></textarea>
+        <textarea id="message" name="message" rows="3" placeholder=" " required maxlength="5000"></textarea>
         <label for="message">How can we help?</label>
       </div>
-      <button type="submit" class="btn btn-primary" data-magnetic>Send enquiry</button>
+      <div class="hp-field" aria-hidden="true">
+        <label for="website">Leave this field empty</label>
+        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+      <button type="submit" class="btn btn-primary">Send enquiry</button>
       <p class="form-status" data-form-status role="status" aria-live="polite"></p>
     </form>
   </section>
@@ -323,19 +342,23 @@
     </div>
     <div class="footer-bottom">
       <span>©2026 azure IM Ltd.</span>
-      <a href="mailto:info@azure-im.com">info@azure-im.com</a>
+      <nav class="footer-links" aria-label="Legal">
+        <a href="/privacy">Privacy</a>
+        <a href="/legal">Legal notice</a>
+        <a href="mailto:info@azure-im.com">info@azure-im.com</a>
+      </nav>
     </div>
+    <p class="footer-legal">
+      azure IM Ltd. is a company registered in England and Wales. Registered office as above.
+    </p>
   </footer>
 
-  <!-- Smooth scroll + animation (progressive enhancement) -->
+  <!-- Animation (progressive enhancement) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
   <script src="main.js" defer></script>
 
-  <!-- Generative visuals (azure currents + digital-infrastructure globe) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" defer></script>
+  <!-- Generative visual (azure currents behind the quote band) -->
   <script src="visuals.js" defer></script>
 </body>
 </html>
